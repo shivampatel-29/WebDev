@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #parent {
+            border: 2px solid red;
+            height: 500px;
+            width: 500px;
+            display: flex;
+            background-color: black;
+            justify-content: center;
+            align-items: center;
+        }
+        #parent div{
+            height: 300px;
+            width: 100px;
+        }
+        #parent div:nth-of-type(1){
+            background-color: orange;
+        }
+         #parent div:nth-of-type(2){
+            background-color: white;
+         }
+          #parent div:nth-of-type(3){
+            background-color: white;
+          }
+           #parent div:nth-of-type(4){
+            background-color: green;
+           }
+    </style>
+</head>
+<body>
+    <div id="parent">
+      <div></div>
+      <div></div>
+      <div></div>
+      <div></div>
+    
+    </div>
+</body>
+</html>
