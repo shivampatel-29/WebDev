@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #parent {
+            border: 2px solid red;
+            height: 1000px;
+            /* width: 1500px; */
+            display: flex;
+            flex-wrap: wrap;
+            background-color: lightcoral;
+            justify-content: center;
+            cursor: pointer;
+            align-items: center;
+            justify-content: space-between;
+        }
+        #parent div{
+            height: 100px;
+            width: 100px;
+            border:solid lightcoral;
+            background-color: blue;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        #one{
+            flex-grow: 1;
+            flex-basis: 200px;;
+        }
+        #two{
+            /* flex-shrink: 2; */
+        }
+     </style>
+     <body>
+        <div id="parent">
+            <div id="one">1</div>
+            <div id="two">2</div>
+            <div>3</div>
+            <div>4</div>
+            <div>5</div>
+            <div>6</div>
+            <div>7</div>
+            <div>8</div>
+
+
+
+        </div>
+     </body>
+  
